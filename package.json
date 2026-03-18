@@ -1,0 +1,23 @@
+{
+  "name": "@qnc/auto_escape",
+  "description": "Composable html auto escaping",
+  "version": "0",
+
+  "main": "build/auto_escape.js",
+  "types": "build/auto_escape.d.ts",
+  "files": [
+    "build/*.js",
+    "build/*.ts",
+    "build/*.map"
+  ],
+  "type": "module",
+  
+  "scripts": {
+    "start": "tsc -w",
+    "build": "tsc",
+    "test": "node build/test.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
+
