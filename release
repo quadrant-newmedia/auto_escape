@@ -22,11 +22,10 @@ npm run build || exit 1;
 npm test || exit 1;
 
 # --access=public is required because this is an organization-scoped package (so access defaults to private) but we don't have a paid account (so can't publish private packages)
-# npm publish --access=public || exit 1;
+npm publish --access=public || exit 1;
 
 git tag -a -m "" $tag || exit 1;
-# have not set up a central/public repo for this project yet
-# git push origin || exit 1;
+git push origin || exit 1;
 
 echo "released $tag"
 

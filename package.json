@@ -1,7 +1,11 @@
 {
   "name": "@qnc/auto_escape",
   "description": "Composable html auto escaping",
-  "version": "0",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quadrant-newmedia/auto_escape"
+  },
 
   "main": "build/auto_escape.js",
   "types": "build/auto_escape.d.ts",
